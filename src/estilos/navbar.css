@@ -1,0 +1,13 @@
+header{
+    box-shadow: none !important
+}
+.nav-link {
+    color: black !important
+}
+.navbarLink span svg{
+    color: black !important
+} 
+
+header li {
+    color: black
+}

@@ -1,0 +1,262 @@
+
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+.contenedorDEtarjetas0 {
+}
+.contenedorDEtarjetas0 .tarjeta {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.contenedorDEtarjetas0 .tarjeta:hover {
+}
+/*#########################*/
+.contenedorDEtarjetas0 .tarjeta .tarjeta-imagen {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+.contenedorDEtarjetas0 .tarjeta .tarjeta-titulo{
+    margin: 0;
+}
+.contenedorDEtarjetas0 .tarjeta .tarjeta-descripcion{
+    margin: 0;
+    margin-bottom: 10px;
+}
+.contenedorDEtarjetas0 .tarjeta .tarjeta-precio{
+    margin: 0;
+    font-weight: bold;
+}
+.darkmodeactivate .contenedorDEtarjetas0 .tarjeta .tarjeta-precio,
+.darkmodeactivate .contenedorDEtarjetas0 .tarjeta .tarjeta-descripcion {
+    color: white;
+}
+.contenedorDEtarjetas0 .tarjeta .tarjeta-{}
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&    &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&  &  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&  &&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&           &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+.contenedorDEtarjetas1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.contenedorDEtarjetas1 .tarjeta {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+    background-color: #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  transition: transform 0.2s
+}
+.contenedorDEtarjetas1 .tarjeta:hover {
+    
+    /* background-color: #eee; */
+  transform: translateY(-5px);
+}
+/*#########################*/
+.contenedorDEtarjetas1 .tarjeta .tarjeta-imagen {
+    width: 150px;
+    height: 150px;
+}
+.contenedorDEtarjetas1 .tarjeta .tarjeta-titulo,
+.contenedorDEtarjetas1 .tarjeta .tarjeta-descripcion,
+.contenedorDEtarjetas1 .tarjeta .tarjeta-precio{
+    display: none;
+}
+.contenedorDEtarjetas1 .tarjeta:hover .tarjeta-titulo{
+    display: block;
+    font-size: 16px;
+    transition:  .3s;
+}
+.contenedorDEtarjetas1 .tarjeta:hover .tarjeta-precio{
+    display: block;
+    font-size: 16px;
+    text-align: end;
+    transition:  .3s;
+}
+.contenedorDEtarjetas1 .tarjeta .tarjeta-{}
+/*&&&&&&&&&&&&&&&&&&&&&&&       &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&  &&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&  &&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&           &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+.contenedorDEtarjetas2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+    
+}
+.contenedorDEtarjetas2 .tarjeta {
+    width: 200px;
+    
+}
+.contenedorDEtarjetas2 .tarjeta .tarjeta-contenido{
+    padding: 4px 8px;
+    background-color: rgb(200, 200, 200);
+    border-radius: 10px;
+    position: absolute;
+    z-index: -1;
+    transform: translateY(-100%) rotateY(90deg);;
+    width: 200px;
+    height: 200px;
+}
+.contenedorDEtarjetas2 .tarjeta:hover .tarjeta-imagen {
+    
+    transform: rotateY(-90deg);
+    transition: .3s;
+}
+.contenedorDEtarjetas2 .tarjeta:hover .tarjeta-contenido {
+    
+    transform:translateY(-100%) rotateY(0);
+    transition: .2s;
+    transition-delay: .3s;
+    z-index: 2;
+
+
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+/*#########################*/
+.contenedorDEtarjetas2 .tarjeta .tarjeta-imagen {
+    width: 200px;
+    height: 200px;
+}
+.contenedorDEtarjetas2 .tarjeta .tarjeta-titulo{
+    max-height: 100px;
+    overflow: hidden;
+    font-size: 21px;
+    color: black
+}
+.contenedorDEtarjetas2 .tarjeta .tarjeta-descripcion{
+    display: none;
+}
+.contenedorDEtarjetas2 .tarjeta .tarjeta-precio{
+    width: 100%;
+    font-size: 18px;
+    text-align: end;
+    color: black
+}
+.darkmodeactivate .contenedorDEtarjetas2 .tarjeta .tarjeta-contenido {
+
+    background-color: #666 
+}
+
+
+
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&& &&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&& &&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&& &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&  &&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&& &&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&  &&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&  &&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+.contenedorDEtarjetas3 {
+}
+.contenedorDEtarjetas3 .tarjeta {
+}
+.contenedorDEtarjetas3 .tarjeta:hover {
+}
+/*#########################*/
+.contenedorDEtarjetas3 .tarjeta .tarjeta-imagen {
+}
+.contenedorDEtarjetas3 .tarjeta .tarjeta-titulo{
+}
+.contenedorDEtarjetas3 .tarjeta .tarjeta-descripcion{
+}
+.contenedorDEtarjetas3 .tarjeta .tarjeta-precio{
+}
+.contenedorDEtarjetas3 .tarjeta .tarjeta-{}
+/*&&&&&&&&&&&&&&&&&&&&& &&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&  &&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&  &&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&  &&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&  &&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&  &&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&  &&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&             &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+/*&&&&&&&&&&&&&&&&&&&&&&&&&&  &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&*/
+.contenedorDEtarjetas4 {
+}
+.contenedorDEtarjetas4 .tarjeta {
+}
+.contenedorDEtarjetas4 .tarjeta:hover {
+}
+/*#########################*/
+.contenedorDEtarjetas4 .tarjeta .tarjeta-imagen {
+}
+.contenedorDEtarjetas4 .tarjeta .tarjeta-titulo{
+}
+.contenedorDEtarjetas4 .tarjeta .tarjeta-descripcion{
+}
+.contenedorDEtarjetas4 .tarjeta .tarjeta-precio{
+}
+.contenedorDEtarjetas4 .tarjeta .tarjeta-{}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

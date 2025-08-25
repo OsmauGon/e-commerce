@@ -1,0 +1,31 @@
+.footer{
+    border-radius: 10px 10px 0 0 ;
+    background-color: #0D6EFD;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    padding: 8px;
+}
+.footer div p{
+    margin: 0;
+}
+.footer div a{
+    margin: 0 8px;
+    color: #ccc
+}
+.footer div a:hover{
+    color:#66f
+}
+.darkmode-footer{
+    color: white;
+}
+
+@media (max-width: 510px) {
+    .footer{
+        font-size: 16px;
+    }
+    .footer-text2{
+       display: none;
+    }
+}
